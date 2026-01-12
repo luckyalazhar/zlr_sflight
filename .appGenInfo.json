@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Jan 05 2026 13:44:55 GMT+0700 (Western Indonesia Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s4hana2022.remoteides.com:1212/sap/opu/odata/sap/ZUI_SFLIGHT_LUC",
+    "appName": "zlr_sflight",
+    "appTitle": "Sflight List Report",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.102.1",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": true,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.0",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Flight"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_Bookings"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
